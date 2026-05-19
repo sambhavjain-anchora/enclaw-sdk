@@ -1,0 +1,47 @@
+{
+  "name": "@enclaw/sdk",
+  "version": "0.1.0",
+  "description": "TypeScript SDK + payload schemas for authoring Enclaw marketplace assets",
+  "license": "MIT",
+  "homepage": "https://github.com/sambhavjain-anchora/enclaw-sdk",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sambhavjain-anchora/enclaw-sdk.git"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./types": {
+      "import": "./dist/types/index.js",
+      "types": "./dist/types/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "prepublishOnly": "pnpm run build"
+  },
+  "keywords": [
+    "enclaw",
+    "marketplace",
+    "agents",
+    "skills",
+    "workflows",
+    "ai"
+  ],
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
